@@ -1,0 +1,30 @@
+Samsung Smart TV - Device Information
+=====================================
+
+Device model: Samsung UN43TU7000FXZA
+Operating system: Tizen
+Platform version: 5.5
+Product version: 4.0
+Firmware version: T-KTSU2AKUC-2743.0
+CPU architecture: ARMv7
+Vendor: Samsung
+Device profile: tv
+
+Smart Development Bridge (SDB)
+------------------------------
+SDB client version: 4.2.36
+Device-reported SDB daemon version: 2.2.31
+SDB plugin version: 3.8.0_TV_REL
+SDB capability version: 1.0
+
+Storage observation during investigation
+----------------------------------------
+Reported total storage: approximately 1,319 MB
+Reported used storage: approximately 934 MB
+Reported available storage: approximately 385 MB
+
+Notes
+-----
+- Values reflect the device and software versions observed during this investigation.
+- Storage figures are approximate and may change with installed apps, updates, and system activity.
+- The SDB client version is the version installed on the host computer; daemon and plugin versions were reported by the TV.
