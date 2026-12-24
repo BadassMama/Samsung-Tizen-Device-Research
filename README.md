@@ -39,6 +39,15 @@ The work focused on understanding the boundary between device connectivity and d
 
 - [Samsung Tizen Developer Mode Investigation](documentation/samsung-tizen-developer-investigation.md) — device details, methodology, SDB capability findings, results, and limitations.
 
+## Evidence
+
+The `evidence/` directory contains supporting records from the investigation:
+
+- [SDB capability report](evidence/sdb-capabilities.txt) — device-reported SDB feature flags.
+- [Device information](evidence/device-information.txt) — model, platform, firmware, and tool details.
+- [SDB connection and command results](evidence/sdb-connection.txt) — connection checks and observed command behavior.
+- [Evidence directory](evidence/) — supporting files and device photographs.
+
 ## Scope and safety
 
 This was a limited investigation of one television and one reported firmware/platform configuration. No root access was obtained, no protected system packages were removed, and no firmware or system partitions were modified.
@@ -47,7 +56,6 @@ Findings may differ across Samsung models, firmware revisions, and regional conf
 
 ## Future work
 
-- Add sanitized command output and supporting evidence.
 - Compare SDB capability reports across additional Tizen devices, if available.
 - Explore smart-TV network behavior using DNS and outbound-connection metadata.
 - Compare platform-level device-management and privacy controls across smart-TV operating systems.
