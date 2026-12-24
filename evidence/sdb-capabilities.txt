@@ -1,0 +1,40 @@
+Samsung Smart Development Bridge (SDB) capability output
+Device: Samsung UN43TU7000FXZA
+Platform version: Tizen 5.5
+CPU architecture: ARMv7
+
+Output captured during the investigation:
+
+secure_protocol:enabled
+intershell_support:disabled
+filesync_support:pushpull
+usbproto_support:disabled
+sockproto_support:enabled
+syncwinsz_support:enabled
+sdbd_rootperm:disabled
+rootonoff_support:disabled
+encryption_support:disabled
+zone_support:disabled
+multiuser_support:enabled
+cpu_arch:armv7
+sdk_toolpath:/home/owner/share/tmp/sdk_tools
+profile_name:tv
+vendor_name:Samsung
+device_name:Tizen
+platform_version:5.5
+product_version:4.0
+sdbd_version:2.2.31
+sdbd_plugin_version:3.8.0_TV_REL
+sdbd_cap_version:1.0
+log_enable:disabled
+log_path:/tmp
+appcmd_support:disabled
+appid2pid_support:enabled
+pkgcmd_debugmode:enabled
+netcoredbg_support:enabled
+
+Notes:
+- This file preserves the capability values reported by the device during testing.
+- Capability flags describe advertised support; they do not guarantee that every related command is usable.
+- The report showed root permissions and root on/off support as disabled.
+- The report showed interactive-shell support as disabled.
