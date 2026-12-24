@@ -1,0 +1,54 @@
+Samsung Smart Development Bridge (SDB) Connection Test
+======================================================
+
+Target device: Samsung UN43TU7000FXZA
+Connection method: Local network
+SDB client version: 4.2.36
+
+Privacy note
+------------
+The TV and host computer's private LAN addresses are intentionally omitted from this public evidence file.
+
+Connection and verification
+----------------------------
+Command: sdb connect [TV_LOCAL_IP]
+Result: Connection succeeded.
+
+Command: sdb devices
+Result: The TV appeared in the connected-device list.
+
+Command: sdb get-serialno
+Result: Returned the TV's local network address.
+Note: The address is omitted from this public record.
+
+Command: sdb get-state
+Result: device
+
+Shell-command tests
+-------------------
+The following commands were tested through SDB:
+
+- sdb shell id
+- sdb shell df -h
+- sdb shell uname -a
+- sdb shell echo TEST
+- sdb shell --help
+
+Observed result: These commands returned no visible output in the tested environment. The shell session also closed rather than providing a usable interactive shell.
+
+Additional observation
+----------------------
+The SDB capability report identified:
+- intershell_support:disabled
+- sdbd_rootperm:disabled
+- rootonoff_support:disabled
+
+Interpretation
+--------------
+The TV was reachable and recognized by SDB, and the connection state was reported as "device". However, the shell tests did not provide usable command output. The capability report also did not advertise interactive-shell support or root permissions.
+
+A successful SDB connection should therefore not be interpreted as unrestricted shell access or root access.
+
+Scope
+-----
+These results describe one test session on one Samsung TV. They do not establish that all SDB commands or access methods behave identically on other models or firmware versions.
